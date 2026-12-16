@@ -535,7 +535,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-Hon — llama.cpp b9000
+llama.cpp b9000
 https://github.com/ggml-org/llama.cpp/tree/b9000
 MIT License
 
@@ -560,11 +560,10 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-Optional model: Google Gemma 4 E2B IT QAT Q4_0 GGUF, unmodified.
+Model attribution: Google Gemma 4 E2B IT QAT Q4_0 GGUF, unmodified.
 https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-gguf
 Copyright Google LLC. Licensed under the Apache License, Version 2.0.
 The full Apache License, Version 2.0 text is included above.
-This text-only integration does not download multimodal projector weights.
 
 Retro game cores
 ================
