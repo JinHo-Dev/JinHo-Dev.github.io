@@ -19,8 +19,8 @@ summary::-webkit-details-marker{display:none}
 .langs a{display:block;padding:8px 12px;border-radius:9px}
 .langs a:hover,.langs a[aria-current=page]{color:var(--blue);background:var(--soft)}
 svg{display:block;flex:none}
-.hero{display:flex;align-items:center;justify-content:space-between;padding:0 4% 0 6%;background:linear-gradient(112deg,#eff6ff,#dfedff 60%,#cbdfff);border-radius:30px;min-height:300px;color:#112747}
-.hero img{width:46%;margin:8px 0}
+.hero{display:flex;align-items:center;justify-content:space-evenly;padding:32px 5%;gap:32px;background:linear-gradient(112deg,#eff6ff,#dfedff 60%,#cbdfff);border-radius:30px;min-height:300px;color:#112747}
+.hero img{margin:8px 0}
 .hero div{max-width:51%}
 h1,h2,h3,p{margin:0}
 h1{font-size:clamp(36px,4.1vw,54px);line-height:1.22;letter-spacing:-.055em}
@@ -59,8 +59,8 @@ code{font-size:14px;word-break:break-all}
 }
 @media(max-width:690px){
  header{height:72px}.brand{font-size:22px}.brand img{width:33px;height:33px}nav>a{display:none}
- .hero{flex-direction:column;padding:30px 19px 6px;text-align:center;border-radius:22px}.hero div{max-width:100%}
- .hero img{width:78%;max-width:255px;margin:5px 0 0}.hero p{margin-top:10px;font-size:15px;text-wrap:balance}.hero h1{font-size:34px}
+ .hero{flex-direction:column;padding:30px 19px;text-align:center;border-radius:22px}.hero div{max-width:100%}
+ .hero img{margin:5px 0 0}.hero p{margin-top:10px;font-size:15px;text-wrap:balance}.hero h1{font-size:34px}
  .grid{grid-template-columns:1fr;gap:11px}.section{font-size:21px;margin:26px 0 13px}
  .item{min-height:94px;border-radius:17px;padding:17px 14px;gap:13px}.item strong{font-size:17px}.item small{font-size:13px}
  .contact{flex-direction:column;align-items:start;padding:22px}.doc{margin-top:15px}article{font-size:16px}footer{margin-top:38px}footer div{gap:10px 16px}
@@ -70,3 +70,14 @@ code{font-size:14px;word-break:break-all}
  .hero{background:linear-gradient(112deg,#192e4e,#1f4174);color:#fff}.hero p{color:#c9dcf6}.button{color:#101824}
 }
 .hero img{height:auto}.tile svg{background:none}
+.hero h1{text-wrap:balance}
+.hero .button{margin-top:24px}
+.hero img{width:196px;border:5px solid #101824;border-radius:32px;box-shadow:0 16px 30px #0f2b5524}
+.guide details{border-bottom:1px solid var(--line);padding:15px 0}
+.guide summary{cursor:pointer;font-weight:600}
+.guide p{max-width:72ch;color:var(--dim);margin:10px 0 0}
+@media(max-width:690px){
+ .hero{gap:20px}
+ .hero img{width:158px;border-radius:26px}
+ .hero .button{font-size:14px;padding-inline:14px}
+}
